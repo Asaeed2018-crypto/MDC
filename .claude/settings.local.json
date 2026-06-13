@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"/Users/as/Desktop/MDC Website/.claude\")",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}

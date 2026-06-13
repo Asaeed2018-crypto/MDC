@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-depth: #0E1E2C;
+  --color-signal-blue: #1666C2;
+  --color-sky: #5BA3F5;
+  --color-slate: #3D5E7C;
+  --color-electric-teal: #00E5FF;
+  --color-ice: #F0F7FF;
+  --color-alabaster: #F8F9FA;
+
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  :root {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-alabaster);
+    color: var(--color-depth);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Focus ring — Electric Teal for all interactive elements */
+  :focus-visible {
+    outline: 2px solid var(--color-electric-teal);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  /* Smooth scrolling offset for sticky nav */
+  [id] {
+    scroll-margin-top: 80px;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Subtle circuit/grid texture overlay */
+  .circuit-bg {
+    background-image: radial-gradient(circle at 1px 1px, rgba(91,163,245,0.12) 1px, transparent 0);
+    background-size: 32px 32px;
+  }
+
+  /* Glow effect for Electric Teal accents */
+  .teal-glow {
+    box-shadow: 0 0 20px rgba(0, 229, 255, 0.25);
+  }
+
+  .teal-text-glow {
+    text-shadow: 0 0 20px rgba(0, 229, 255, 0.4);
+  }
+}
