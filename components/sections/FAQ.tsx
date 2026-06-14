@@ -3,29 +3,29 @@ import Accordion from "@/components/ui/Accordion";
 
 const faqs = [
   {
-    question: "How long does a typical engagement take?",
+    question: "How quickly will we see results?",
     answer:
-      "It depends on scope, but most of our engagements deliver first tangible value within 6 weeks. Full transformation programmes typically run 3–6 months. We design phases so you can evaluate before committing to later stages.",
+      "Most clients see tangible results within 6 weeks of starting. We deliberately structure work in phases so you're not waiting months to see whether the investment was worth it.",
   },
   {
-    question: "Do you work with companies that already have an internal tech team?",
+    question: "We already have an IT team — do we still need you?",
     answer:
-      "Yes — the majority of our engagements are alongside existing engineering teams, not instead of them. We're here to add capability, velocity, and independent perspective, then transfer knowledge so your team can own the outcome.",
+      "Yes, and we work well alongside internal teams. We bring outside perspective, specialist skills, and senior experience your team may not have. We transfer everything we do so your team is stronger after we leave.",
   },
   {
-    question: "How are you different from a big-four consultancy?",
+    question: "Why not just use one of the big consultancies?",
     answer:
-      "Three main differences: we only staff senior engineers and architects (no junior resourcing); we hold no vendor agreements so our advice is genuinely independent; and we'll tie part of our fees to outcomes if the scope allows. Fewer PowerPoints, more working software.",
+      "Big firms charge premium rates and often staff projects with their most junior people. With MDC, the experts you meet are the experts who do the work — and we tie part of our fee to results, not just time spent.",
   },
   {
-    question: "What does the initial consultation involve?",
+    question: "What happens in the first call?",
     answer:
-      "A 45-minute call to understand your situation and objectives. We'll come prepared with questions, and at the end you'll have a clear sense of how we'd approach the problem and whether we're the right fit. No sales pitch.",
+      "A straightforward 45-minute conversation about your situation. We'll ask questions, share our initial thinking, and tell you honestly whether we're the right fit. No hard sell — if we're not right for you, we'll tell you.",
   },
   {
-    question: "Can you help with a specific phase, or do we need to engage end-to-end?",
+    question: "Do we have to commit to a long contract?",
     answer:
-      "We're flexible. Some clients bring us in purely for architecture review and design; others want embedded delivery. We can scope an engagement for any phase of the technology lifecycle.",
+      "No. We work in defined phases with clear deliverables at each stage. You can assess the value after each phase before deciding to continue. Most clients stay because the results speak for themselves.",
   },
 ];
 
@@ -35,8 +35,8 @@ export default function FAQ() {
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="08 — FAQ"
-          title="Common questions"
-          subtitle="Anything else? Reach us at hello@mdc.co"
+          title="Questions we hear from CEOs"
+          subtitle="Still unsure? Email us at hello@mdc.co — we respond the same day."
         />
         <Accordion items={faqs} />
       </div>

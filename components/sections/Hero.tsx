@@ -81,7 +81,7 @@ export default function Hero() {
           transition={{ duration: 0.7, ease: "easeOut" }}
         >
           <span className="inline-block mb-6 px-4 py-1.5 rounded-full border border-electric-teal/30 bg-electric-teal/10 text-electric-teal text-xs font-mono font-semibold tracking-[0.2em] uppercase">
-            AI-First Technology Consultancy
+            Technology Consultancy for Leaders
           </span>
         </motion.div>
 
@@ -91,9 +91,9 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, ease: "easeOut", delay: 0.1 }}
         >
-          Build technology that{" "}
+          Stop losing ground to{" "}
           <span className="relative inline-block">
-            <span className="text-electric-teal teal-text-glow">stays ahead</span>
+            <span className="text-electric-teal teal-text-glow">faster competitors</span>
             <motion.span
               className="absolute -bottom-1 left-0 right-0 h-0.5 bg-electric-teal/60 rounded-full"
               initial={{ scaleX: 0 }}
@@ -102,7 +102,6 @@ export default function Hero() {
               style={{ originX: 0 }}
             />
           </span>
-          {" "}of the disruption
         </motion.h1>
 
         <motion.p
@@ -111,8 +110,8 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, ease: "easeOut", delay: 0.25 }}
         >
-          We partner with ambitious organisations to implement AI, modernise cloud infrastructure,
-          and engineer the platforms that compress time-to-value from years to weeks.
+          AI is reshaping every industry. We help business leaders cut costs, move faster, and
+          make smarter decisions — without needing to become technology experts themselves.
         </motion.p>
 
         <motion.div
@@ -129,14 +128,35 @@ export default function Hero() {
           </Link>
           <a href="#services">
             <Button variant="ghost" size="lg">
-              Explore Services
+              See How We Help
             </Button>
           </a>
         </motion.div>
 
+        {/* Outcome proof-points — lead with results, above the fold */}
+        <motion.dl
+          className="mt-14 grid grid-cols-3 gap-4 sm:gap-8 max-w-2xl mx-auto"
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, ease: "easeOut", delay: 0.55 }}
+        >
+          {[
+            { value: "$47M+", label: "Saved for clients" },
+            { value: "120+", label: "Projects delivered" },
+            { value: "6 wks", label: "To first results" },
+          ].map((stat) => (
+            <div key={stat.label} className="text-center">
+              <dt className="text-2xl sm:text-3xl font-bold font-mono text-electric-teal tabular-nums">
+                {stat.value}
+              </dt>
+              <dd className="mt-1 text-xs sm:text-sm text-sky/70">{stat.label}</dd>
+            </div>
+          ))}
+        </motion.dl>
+
         {/* Scroll cue */}
         <motion.div
-          className="mt-20 flex flex-col items-center gap-2 text-white/30"
+          className="mt-14 flex flex-col items-center gap-2 text-white/30"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 1.5, duration: 0.6 }}

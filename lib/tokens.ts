@@ -13,39 +13,45 @@ export const colors = {
 export const services = [
   {
     id: "cloud",
-    title: "Cloud Architecture",
+    title: "Cut Your IT Costs",
     description:
-      "Design and migrate enterprise workloads to AWS, Azure, or GCP. We engineer for resilience, cost-efficiency, and developer velocity from day one.",
+      "Move your business to the cloud and reduce infrastructure spend by up to 40%. No disruption to your operations — we handle the transition end to end.",
+    outcome: "Up to 40% lower IT spend",
   },
   {
     id: "ai",
-    title: "AI Implementation",
+    title: "Put AI to Work",
     description:
-      "Embed practical AI — from LLM-powered workflows to custom ML pipelines — directly into your products and internal operations.",
+      "Automate repetitive tasks, speed up decision-making, and free your team to focus on what matters. We implement AI that delivers results in weeks, not years.",
+    outcome: "Hundreds of hours saved per quarter",
   },
   {
     id: "platform",
-    title: "Platform & ITSM Advisory",
+    title: "Fix Slow Internal Systems",
     description:
-      "Streamline service delivery with modern ITSM tooling, platform engineering practices, and internal developer portals that actually get used.",
+      "When your tools are slowing your people down, revenue suffers. We replace clunky processes with systems your team will actually use.",
+    outcome: "Faster teams, fewer bottlenecks",
   },
   {
     id: "data",
-    title: "Data & Integration",
+    title: "Turn Data into Decisions",
     description:
-      "Unify fragmented data estates with event-driven architecture, API strategy, and a modern data stack built for real-time insight.",
+      "Most businesses are sitting on valuable data they can't use. We connect your systems and surface the insights that drive better business decisions.",
+    outcome: "One clear view of your business",
   },
   {
     id: "security",
-    title: "Security & Compliance",
+    title: "Protect the Business",
     description:
-      "Identify gaps, meet regulatory requirements, and bake security into the SDLC so compliance is a by-product of engineering, not a sprint blocker.",
+      "A single breach can cost more than years of prevention. We identify your vulnerabilities and close them — before someone else finds them first.",
+    outcome: "Risk reduced, reputation protected",
   },
   {
     id: "strategy",
     title: "Technology Strategy",
     description:
-      "Translate board-level ambition into actionable technology roadmaps, vendor selection, and build-vs-buy decisions backed by independent advice.",
+      "Not sure where to invest next? We give you an independent view of your options, help you avoid expensive mistakes, and build a plan the board can get behind.",
+    outcome: "A plan the board can back",
   },
 ] as const;
 

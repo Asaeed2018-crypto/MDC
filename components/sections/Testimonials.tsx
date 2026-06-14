@@ -7,6 +7,7 @@ import SectionHeader from "@/components/ui/SectionHeader";
 
 const testimonials = [
   {
+    result: "18 months → 11 weeks",
     quote:
       "MDC compressed our cloud migration timeline from 18 months to 11 weeks without a single production incident. The level of technical depth and commercial awareness in one team is genuinely rare.",
     name: "Sarah Okonkwo",
@@ -15,6 +16,7 @@ const testimonials = [
     initials: "SO",
   },
   {
+    result: "Millions saved on lock-in",
     quote:
       "We'd worked with three other consultancies before MDC. The difference is they actually hold an opinion — and it's usually right. They saved us from a vendor lock-in that would have cost us millions.",
     name: "James Whitfield",
@@ -23,6 +25,7 @@ const testimonials = [
     initials: "JW",
   },
   {
+    result: "1,200 hours saved per quarter",
     quote:
       "The AI workflow implementation alone saved our operations team 1,200 hours in the first quarter. MDC didn't just implement — they transferred the knowledge so we could continue evolving it ourselves.",
     name: "Priya Nambiar",
@@ -52,7 +55,11 @@ export default function Testimonials() {
               transition={{ duration: 0.5, delay: i * 0.12 }}
             >
               <Card className="h-full flex flex-col">
-                <Quote className="w-7 h-7 text-signal-blue/40 mb-4 shrink-0" aria-hidden="true" />
+                {/* Lead with the result, not the prose */}
+                <p className="text-lg font-bold text-depth mb-4 leading-snug">
+                  {t.result}
+                </p>
+                <Quote className="w-6 h-6 text-signal-blue/40 mb-3 shrink-0" aria-hidden="true" />
                 <blockquote className="flex-1">
                   <p className="text-slate text-sm leading-relaxed italic">&ldquo;{t.quote}&rdquo;</p>
                 </blockquote>

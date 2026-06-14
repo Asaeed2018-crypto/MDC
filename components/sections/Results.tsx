@@ -16,8 +16,8 @@ export default function Results() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="03 — Our Impact"
-          title="Numbers that matter"
-          subtitle="We hold ourselves accountable to outcomes, not outputs."
+          title="Real results for real businesses"
+          subtitle="We measure success the same way you do — in money saved, time recovered, and growth unlocked."
           light
         />
 

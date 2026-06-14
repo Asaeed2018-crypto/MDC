@@ -20,10 +20,10 @@ export default function ContactPage() {
               Get in touch
             </span>
             <h1 className="text-4xl md:text-5xl font-bold text-white">
-              Start the conversation
+              Let&apos;s talk about your business
             </h1>
             <p className="mt-4 text-sky/80 text-lg">
-              Tell us what you&apos;re working on. We&apos;ll come back within one business day.
+              No jargon, no hard sell. Just an honest conversation about how we can help.
             </p>
           </div>
         </div>

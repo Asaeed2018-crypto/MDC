@@ -8,34 +8,38 @@ const steps = [
   {
     number: "01",
     icon: Search,
-    title: "Discover",
+    title: "Understand",
     description:
-      "We run structured discovery workshops to map your current state, identify friction, and uncover strategic opportunities most consultancies miss.",
+      "We spend time understanding your business — what's working, what isn't, and where the biggest opportunities are. No assumptions, no templates.",
     duration: "1–2 weeks",
+    deliverable: "A ranked list of your biggest opportunities",
   },
   {
     number: "02",
     icon: Pencil,
-    title: "Design",
+    title: "Plan",
     description:
-      "Architecture decisions, technology selection, and a detailed delivery roadmap — built collaboratively with your team, not handed over in a PDF.",
+      "We produce a clear plan with defined costs, timelines, and expected returns. You see exactly what you're getting before anything starts.",
     duration: "2–4 weeks",
+    deliverable: "A costed plan with expected return",
   },
   {
     number: "03",
     icon: Rocket,
     title: "Deliver",
     description:
-      "Embedded delivery in short sprints with observable progress. We ship working software, not slide decks.",
+      "We build and implement with your team alongside us — so you stay in control and your people are confident running things after we leave.",
     duration: "Ongoing",
+    deliverable: "Working solutions, live in your business",
   },
   {
     number: "04",
     icon: TrendingUp,
-    title: "Optimise",
+    title: "Measure",
     description:
-      "Post-delivery we measure against the outcomes we committed to, tune for performance, and hand over to your team with confidence.",
+      "We track the results against what we promised and stay accountable until you're satisfied. No disappearing after the invoice is paid.",
     duration: "2–4 weeks",
+    deliverable: "Proof of the return on your investment",
   },
 ];
 
@@ -45,8 +49,8 @@ export default function Process() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="02 — How We Work"
-          title="A process engineered for speed and certainty"
-          subtitle="Four phases. No wasted cycles. Measurable outcomes at every gate."
+          title="Clear steps. No surprises. Results you can see."
+          subtitle="You'll always know where your money is going and what it's producing. Here's exactly how an engagement works."
         />
 
         {/* Desktop: horizontal connector */}
@@ -78,7 +82,16 @@ export default function Process() {
                     {step.number}
                   </span>
                   <h3 className="text-xl font-bold text-depth mb-2">{step.title}</h3>
-                  <p className="text-sm text-slate leading-relaxed mb-3">{step.description}</p>
+                  <p className="text-sm text-slate leading-relaxed mb-4">{step.description}</p>
+
+                  {/* What the client walks away with at this gate */}
+                  <p className="text-xs font-semibold text-depth mb-3 px-2">
+                    <span className="block text-[10px] font-mono uppercase tracking-widest text-signal-blue/70 mb-1">
+                      What you get
+                    </span>
+                    {step.deliverable}
+                  </p>
+
                   <span className="text-xs font-mono px-3 py-1 rounded-full bg-signal-blue/10 text-signal-blue border border-signal-blue/20">
                     {step.duration}
                   </span>
