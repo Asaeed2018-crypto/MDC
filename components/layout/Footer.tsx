@@ -32,8 +32,8 @@ export default function Footer() {
               <span className="text-xl font-bold text-white">MDC</span>
             </Link>
             <p className="text-sky/80 text-sm leading-relaxed max-w-xs mb-6">
-              We build the technology foundations that let businesses move at the speed of AI.
-              Independent advice. Measurable outcomes.
+              We help business leaders use technology to cut costs, move faster, and outpace the competition.
+              Plain language. Real results.
             </p>
 
             {/* Contact info */}

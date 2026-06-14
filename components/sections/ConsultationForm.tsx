@@ -54,8 +54,8 @@ export default function ConsultationForm() {
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="07 — Get Started"
-          title="Book a consultation"
-          subtitle="Tell us about your challenge. We'll come back within one business day to schedule an introductory call."
+          title="Let's talk about your business"
+          subtitle="Tell us what's slowing you down or costing you money. We'll respond within one business day with our honest take."
         />
 
         <div className="bg-white rounded-3xl border border-sky/20 shadow-xl shadow-sky/5 p-8 md:p-12">
@@ -148,7 +148,7 @@ export default function ConsultationForm() {
                   {status === "loading" ? "Sending…" : "Send enquiry"}
                 </Button>
                 <p className="text-xs text-slate/60">
-                  No spam. No sales calls unless you want one. We treat your data with respect.
+                  No jargon. No obligation. Just an honest conversation about whether we can help.
                 </p>
               </div>
             </form>

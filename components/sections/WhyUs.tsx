@@ -7,27 +7,27 @@ import SectionHeader from "@/components/ui/SectionHeader";
 const differentiators = [
   {
     icon: Zap,
-    title: "AI-native, not AI-adjacent",
+    title: "We speak business, not jargon",
     description:
-      "We don't bolt AI onto legacy thinking. Every engagement is designed from the ground up for the AI-accelerated world — from architecture to team operating model.",
+      "No acronyms, no technical fog. We explain everything in plain language so you can make informed decisions with confidence — not just sign off on things you don't fully understand.",
   },
   {
     icon: Users,
-    title: "Senior delivery, always",
+    title: "You get our best people, every time",
     description:
-      "No bait-and-switch. The people you meet in discovery are the people who build your solution. No junior subcontracting after the SOW is signed.",
+      "The experts you meet at the start are the people who do the work. We never hand projects to junior staff once the contract is signed.",
   },
   {
     icon: LineChart,
-    title: "Outcome contracts available",
+    title: "We put our fees on the line",
     description:
-      "We're confident enough in our delivery to tie a portion of our fees to the results we agree on upfront. Aligned incentives make better work.",
+      "We're confident enough in our results to tie part of our payment to the outcomes we agree upfront. If we don't deliver, you don't pay in full.",
   },
   {
     icon: Lock,
-    title: "Vendor-independent advice",
+    title: "Advice you can trust",
     description:
-      "We hold no reseller or referral agreements with cloud or SaaS vendors. Our recommendations are based purely on what's right for your problem.",
+      "We have no deals with technology vendors. When we recommend a solution, it's because it's right for your business — not because we earn a commission.",
   },
 ];
 
@@ -40,8 +40,8 @@ export default function WhyUs() {
           <div>
             <SectionHeader
               eyebrow="04 — Why MDC"
-              title="The consultancy model is broken. We fixed it."
-              subtitle="Most consultancies optimise for headcount and day rates. We optimise for your outcomes. Here's what that looks like in practice."
+              title="A consultancy that works for you, not against you."
+              subtitle="Most consultancies bill by the hour and drag projects out. We do the opposite — and we've built our business model to prove it."
               align="left"
             />
           </div>

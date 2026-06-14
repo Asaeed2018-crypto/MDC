@@ -37,20 +37,20 @@ export default function About() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start mb-20">
           <SectionHeader
             eyebrow="06 — About MDC"
-            title="Built by practitioners, not pitch artists"
+            title="We've sat in your chair. We know what's at stake."
             align="left"
             light
           />
           <div>
             <p className="text-sky/80 leading-relaxed mb-6">
-              MDC was founded on a single conviction: that the technology consultancy model needed
-              disrupting as much as the industries it serves. We built a firm of senior practitioners
-              who have shipped real products, led engineering organisations, and made the hard
-              technology decisions — not just advised on them from the outside.
+              MDC was built for business leaders who are tired of being sold expensive technology
+              projects that take too long, cost too much, and don&apos;t deliver what was promised.
+              We&apos;ve been on the inside of those projects — and we built MDC to do it differently.
             </p>
             <p className="text-sky/60 leading-relaxed mb-8">
-              We&apos;re deliberately boutique. We take on a limited number of engagements at any given
-              time so that every client gets our best thinking and our most experienced people.
+              We keep our team small on purpose. We only take on a handful of clients at a time
+              so that every engagement gets our full focus — not a rotating cast of consultants
+              who barely know your business.
             </p>
             <Link href="/contact">
               <Button variant="primary" size="md">
